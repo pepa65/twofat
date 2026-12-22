@@ -26,7 +26,7 @@ import (
 )
 
 const (
-	version    = "3.0.5"
+	version    = "3.0.6"
 	maxNameLen = 20
 	period     = 30
 )
